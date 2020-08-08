@@ -1,4 +1,5 @@
   * [Home](https://github.com/aleosolutions/blog/wiki)
+  * [News and announcements](https://github.com/aleosolutions/blog/wiki/News-and-announcements)
   * [Usage](https://github.com/aleosolutions/blog/wiki/Usage)
     * [Tutorial mode](https://github.com/aleosolutions/blog/wiki/Usage%3A-Tutorial-Mode)
   * [Roadmap](https://github.com/aleosolutions/blog/wiki/Roadmap)
